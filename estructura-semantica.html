@@ -1,0 +1,130 @@
+<!doctype html>
+<!-- html: Define el idioma de la página, crucial para lectores de pantalla y SEO -->
+<html lang="es">
+  <head>
+    <!-- meta charset: Define la codificación de caracteres (permite eñes, acentos, etc.) -->
+    <meta charset="UTF-8" />
+
+    <!-- meta viewport: Hace que la página sea responsiva en dispositivos móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- meta description: Breve descripción de la página que aparece en los buscadores (Google) -->
+    <meta
+      name="description"
+      content="Ejemplo de estructura HTML5 semántica y accesible para estudiantes."
+    />
+     <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css?family=Tangerine">
+     <style>
+      body {
+        font-family: 'Tangerine', serif;
+        font-size: 48px;
+      }
+     </style>
+    <!-- title: El título que se muestra en la pestaña del navegador -->
+    <title>Estructura Semántica en HTML5</title>
+  </head>
+  <body>
+    <!-- ==================== CABECERA DE LA PÁGINA ==================== -->
+    <!-- header: Representa el grupo de ayudas introductorias o de navegación. 
+         Suele contener el logo, el título del sitio y a veces el buscador. -->
+    <header>
+      <h1>Mi Sitio Web Aprendizaje</h1>
+      <p>Aprender desarrollo web de forma correcta</p>
+    </header>
+
+    <!-- ==================== BARRA DE NAVEGACIÓN ==================== -->
+    <!-- nav: Contiene los enlaces principales de navegación del sitio. 
+         Ayuda a los motores de búsqueda y lectores de pantalla a saber dónde está el menú. -->
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#articulos">Blog</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <!-- ==================== CONTENIDO PRINCIPAL ==================== -->
+    <!-- main: Define el contenido único y principal de la página. 
+         ¡IMPORTANTE! Solo debe haber un elemento <main> por página. -->
+    <main>
+      <!-- ================= SECCIÓN DE CONTENIDO ================= -->
+      <!-- section: Agrupa contenidos relacionados por un tema. 
+             Normalmente empieza con un encabezado (h2, h3...). -->
+      <section id="articulos">
+        <h2>Últimas Publicaciones</h2>
+
+        <!-- ================= ARTÍCULO DE BLOG ================= -->
+        <!-- article: Representa una composición autónoma y completa en sí misma, 
+                 que podría ser reutilizada o distribuida de forma independiente (ej: un post, noticia). -->
+        <article>
+          <!-- header (dentro de article): Cabecera específica de este artículo -->
+          <header>
+            <h3>Introducción a HTML5 Semántico</h3>
+            <p>
+              Publicado por <strong>Juan Pérez</strong> el
+              <!-- time: Representa fechas y horas en un formato legible para máquinas -->
+              <time datetime="2026-05-20">20 de Mayo de 2026</time>
+            </p>
+          </header>
+
+          <p>
+            Escribir código semántico mejora la accesibilidad para personas con
+            discapacidad visual y ayuda a posicionar mejor en Google (SEO).
+          </p>
+
+          <!-- figure: Se usa para agrupar contenido ilustrativo como imágenes, diagramas o código, 
+                     junto con una leyenda o descripción. -->
+          <figure>
+            <img
+              src="web-semantics.png"
+              alt="Esquema visual de HTML5 semántico"
+              width="300"
+            />
+            <!-- figcaption: La leyenda o descripción de la imagen asociada -->
+            <figcaption>Esquema de las áreas de una web semántica.</figcaption>
+          </figure>
+
+          <!-- footer (dentro de article): Pie de página específico del artículo -->
+          <footer>
+            <p>Categoría: <mark>Desarrollo Web</mark></p>
+            <!-- mark: Resalta texto importante -->
+          </footer>
+        </article>
+
+        <!-- ================= OTRO ARTÍCULO (EJ. INTERACTIVO) ================= -->
+        <article>
+          <h3>Preguntas Frecuentes</h3>
+          <!-- details y summary: Permite crear un acordeón o menú desplegable nativo sin usar JavaScript -->
+          <details>
+            <summary>¿Qué es la semántica web?</summary>
+            <p>
+              Es el uso de etiquetas HTML que describen claramente el
+              significado del contenido tanto a los desarrolladores como a los
+              navegadores.
+            </p>
+          </details>
+        </article>
+      </section>
+
+      <!-- ================= BARRA LATERAL (CONTENIDO ADICIONAL) ================= -->
+      <!-- aside: Contiene información relacionada indirectamente con el contenido principal. 
+             Suele usarse para barras laterales de publicidad, perfiles de autor, enlaces a posts recomendados, etc. -->
+      <aside>
+        <h3>Sobre el Autor</h3>
+        <p>
+          Profesor de desarrollo web enfocado en enseñar buenas prácticas y
+          código limpio.
+        </p>
+      </aside>
+    </main>
+
+    <!-- ==================== PIE DE PÁGINA ==================== -->
+    <!-- footer: Define el pie de página del sitio. 
+         Suele contener información de copyright, enlaces legales, redes sociales y datos de contacto. -->
+    <footer>
+      <p>&copy; 2026 Curso de Páginas Web. Todos los derechos reservados.</p>
+      <p>Contacto: <a href="mailto:info@curso.com">info@curso.com</a></p>
+    </footer>
+  </body>
+</html>
